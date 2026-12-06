@@ -57,31 +57,22 @@
 
 
     <script>
-        // const price = 150000;
-        // let discount = 0;
+        /*
+            재고가 10개 이상이면 재고 충분
+            재고가 1개 이상 10개 미만이면 재고 부족
+            재고가 0개이면 품절
+        */
 
-        // if (price >= 100000) {
-        //     discount = 10000;
-        // } else {
-        //     discount = 0;
-        // }
+        const product = 'MacBook Pro';
+        const stock = 5;
 
-        // console.log(`상품 가격 : ${price}`);
-        // console.log(`할인 금액 : ${discount}`);
-        // console.log(`최종 결제 금액 : ${price - discount}`);
-
-        const price = 150000;
-        let discount = 0;
-
-        if(price >= 100000){
-            discount = 10000;
+        if(stock >= 10){
+            console.log(`${product} : 재고 충분`);
+        }else if(stock >= 1){
+            console.log(`${product} : 재고 부족`)
         }else{
-            discount = 0;
+            console.log('품절');
         }
-
-        console.log(`상품 가격 : ${price}`);
-        console.log(`할인 금액 : ${discount}`);
-        console.log(`최종 결제 금액 : ${price - discount}`);
     </script>
 
 </body>

@@ -14,34 +14,23 @@
 
     <script>
         /*
-            상품 가격이 120000원이고, 수량이 2개야.
-
-            다음 조건을 코드로 만들어봐.
-
-            * 가격 × 수량이 200,000원 이상이면 "무료 배송"
-            * 200,000원 미만이면 "배송비 3,000원"
-
-            조건
-
-            1. price, quantity 변수를 만든다.
-            2. 산술 연산자로 총 상품 금액을 계산한다.
-            3. 비교 연산자를 사용해서 200,000원 이상인지 확인한다.
-            4. 삼항 연산자를 사용해서 결과를 출력한다.
+            상품 가격은 50,000원이다.
+            구매 수량은 3개다.
+            총금액을 계산한다.
+            총금액이 100,000원 이상인지 비교한다.
+            배송비 3,000원을 더한 최종 금액을 계산한다.
+            최종 금액과 무료 배송 여부를 콘솔에 출력한다.
         */
 
-        // const price = 120000;
-        // const quantity = 2;
-        // const result = price * quantity;
-        // const total = result >= 200000 ? '무료 배송' : '배송비 3,000원';
-        // console.log(total);
+        let price = 50000;
+        let quantity = 3;
 
-        const price = 120000;
-        const quantity = 2;
-        const result = price * quantity;
-        const total = result >= 20000 ? '무료 배송' : '배송비 3,000원';
-        console.log(total);
+        let total = price * quantity;
+        let total2 = total + 3000;
+
+        let result = total2 >= 100000 ? '무료 배송' : '3,000원 부담';
+
+        console.log(total2, result);
     </script>
-    
-    
 </body>
 </html>

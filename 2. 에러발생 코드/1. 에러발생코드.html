@@ -56,16 +56,15 @@
         const decrease = document.querySelector('#decrease');
 
         let num = 0;
-        const result = function(){counter.innerHTML = num};
+        const result = function(){counter.innerHTML = num}
 
         increase.onclick = function(){
-            num++;
+            num++
             console.log('increase 클릭됨', num);
             result();
         }
-
         decrease.onclick = function(){
-            num--;
+            num--
             console.log('decrease 클릭됨', num);
             result();
         }

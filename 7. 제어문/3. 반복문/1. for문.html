@@ -54,18 +54,29 @@
     -->
 
     <script>
-        const products = ['노트북', '키보드', '마우스', '모니터'];
-        const stocks = [3, 0, 5, 0];
+        /*
+            for문으로 모든 상품을 하나씩 확인하기
+            상품 가격이 1,000,000원 이상이면 고가 상품
+            상품 가격이 100,000원 이상이면 일반 상품
+            상품 가격이 100,000원 미만이면 저가 상품
+            상품명과 상품 분류를 console.log()로 출력하기
+        */
 
-        // for (let i = 0; i < products.length; i++) {
-        //     if (stocks[i] > 0) {
-        //         console.log(`${products[i]} - 재고 ${stocks[i]}개`);
-        //     }
-        // }
+        const products = [
+            { name: 'MacBook Pro', price: 2790000 },
+            { name: 'iPhone 17', price: 1590000 },
+            { name: 'AirPods Pro', price: 349000 },
+            { name: 'Keyboard', price: 80000 },
+            { name: 'Mouse', price: 50000 }
+        ];
 
         for(let i = 0; i < products.length; i++){
-            if(stocks[i] > 0){
-                console.log(`${products[i]} - 재고 ${stocks[i]}개`);
+            if(products[i].price >= 1000000){
+                console.log(`${products[i].name} : 고가 상품`);
+            }else if(products[i].price >= 100000){
+                console.log(`${products[i].name} : 일반 상품`);
+            }else{
+                console.log(`${products[i].name} : 저가 상품`);
             }
         }
     </script>

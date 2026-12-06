@@ -15,31 +15,29 @@
 
     <script>
         /*
-            1. 상품 이름에 "폰"이 포함되어 있으면 continue를 사용해서 건너뛴다.
-            2. "폰"이 포함되지 않은 상품만 출력한다.
-            3. indexOf()를 반드시 사용한다.
-            4. break는 사용하지 않는다.
-
-            확인한 상품 : 노트북
-            확인한 상품 : 키보드
-            확인한 상품 : 마우스
-            확인한 상품 : 모니터
+            for문으로 모든 상품을 확인하기
+            재고가 0개인 상품은 continue로 건너뛰기
+            재고가 있는 상품만 상품명과 재고 수량 출력하기
+            마지막에 판매 가능한 상품 개수 출력하기
         */ 
-        const products = ['노트북', '키보드', '아이폰', '마우스', '갤럭시폰', '모니터'];
-        // for(let i = 0; i < products.length; i++){
-        //     if(products[i].indexOf('폰') !== -1){
-        //         continue;
-        //     }
-        //     console.log(`확인한 상품 : ${products[i]}`);
-        // }
+        const products = [
+            { name: 'MacBook Pro', stock: 5 },
+            { name: 'iPhone 17', stock: 0 },
+            { name: 'AirPods Pro', stock: 3 },
+            { name: 'iPad Pro', stock: 0 },
+            { name: 'Apple Watch', stock: 7 }
+        ];
 
+        let count = 0; // 마지막 개수 출력 변수
 
         for(let i = 0; i < products.length; i++){
-            if(products[i].indexOf('폰') !== -1){
+            if(products[i].stock === 0){
                 continue;
             }
-            console.log(`확인한 상품 : ${products[i]}`);
+            count++;
+            console.log(`${products[i].name} : 재고 ${products[i].stock}개`);
         }
+        console.log(`판매 가능한 상품 개수 : ${count}`);
     </script>
     
 </body>

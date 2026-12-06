@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로퍼티 값 갱신, 동적 생선, 삭제</title>
+</head>
+<body>
+
+    <!-- 
+        <프로퍼티 값 갱신, 동적 생선, 삭제>
+        1. 프로퍼티 값 갱신
+        = 이미 존재하는 프로퍼티에 값을 할당하면 프로퍼티 값이 갱신
+
+        2. 프로퍼티 동적 생성
+        = 존재하지 않는 프로퍼티에 값을 할당하면 프로퍼티가 동적으로 생성되어 추가되고 프로퍼티 값이 할당
+
+        3. 프로퍼티 삭제
+        = delete 연산자는 객체의 프로퍼티를 삭제한다
+        = 이때 delete 연산자의 피연산자는 프로퍼티 값에 접근할 수 있는 표현식이어야 한다
+        = 만약 존재하지 않는 프로퍼티를 삭제하면 아무런 에러 없이 무시한다
+    -->
+
+    <script>
+        // 1. 프로퍼티 값 갱신
+        let person = {
+            name : "Lee"
+        }
+        // person 객체에 name 프로퍼티가 존재하므로 name 프로퍼티의 값이 갱신
+        person.name = 'Kim';
+        console.log(person.name); // Kim
+
+
+        // 2. 프로퍼티 동적 생성
+        let person2 = {
+            name : 'Lee'
+        }
+        // person2 객체에는 age 프로퍼티가 존재하지 않는다
+        // 따라서 person2 객체에 age 프로퍼티가 동적으로 생성되고 값이 할당
+        person2.age = 20;
+
+        console.log(person2); // name: 'Lee', age: 20
+
+        // 3. 프로퍼티 삭제
+        let person3 = {
+            name : "Lee"
+        }
+        // 프로퍼티 동적 생성
+        person3.age = 20;
+        // person3 객체에 age 프로퍼티가 존재
+        // 따라서 delete 연산자로 address 프로퍼티를 삭제할 수 없다 이때 에러가 발생하지 않는다
+        delete person3.address;
+        console.log(person3); // name : "Lee"
+    </script>
+    
+</body>
+</html>
