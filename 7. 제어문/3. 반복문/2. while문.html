@@ -32,10 +32,19 @@
         let usePoint = 3000;
         let count = 0;
 
-        while(point >= usePoint){
-            point -= usePoint // 반복할 때마다 3,000포인트 차감하기
-            count++; // 차감할 때마다 횟수를 1씩 증가시키기
+        // while(point >= usePoint){
+        //     point -= usePoint // 반복할 때마다 3,000포인트 차감하기
+        //     count++; // 차감할 때마다 횟수를 1씩 증가시키기
 
+        //     console.log(`${count}회 차감 : ${point}포인트 남음`);
+        // }
+        // console.log(`총 차감 포인트 : ${count}회`);
+        // console.log(`남은 포인트 : ${point}포인트`);
+
+
+        while(point >= usePoint){
+            point -= usePoint
+            count++;
             console.log(`${count}회 차감 : ${point}포인트 남음`);
         }
         console.log(`총 차감 포인트 : ${count}회`);

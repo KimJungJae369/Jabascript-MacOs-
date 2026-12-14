@@ -19,7 +19,7 @@
         = 가장 일반적으로 사용
             ex)
                 for(변수 선언문 또는 할당문; 조건식; 증감식){
-                    조선식이 '참'인 경우 반복 실행될 문;
+                    조건식이 '참'인 경우 반복 실행될 문;
                 }
         = for문은 가장 중요하다
 
@@ -62,6 +62,24 @@
             상품명과 상품 분류를 console.log()로 출력하기
         */
 
+        // const products = [
+        //     { name: 'MacBook Pro', price: 2790000 },
+        //     { name: 'iPhone 17', price: 1590000 },
+        //     { name: 'AirPods Pro', price: 349000 },
+        //     { name: 'Keyboard', price: 80000 },
+        //     { name: 'Mouse', price: 50000 }
+        // ];
+
+        // for(let i = 0; i < products.length; i++){
+        //     if(products[i].price >= 1000000){
+        //         console.log(`${products[i].name} : 고가 상품`);
+        //     }else if(products[i].price >= 100000){
+        //         console.log(`${products[i].name} : 일반 상품`);
+        //     }else{
+        //         console.log(`${products[i].name} : 저가 상품`);
+        //     }
+        // }
+
         const products = [
             { name: 'MacBook Pro', price: 2790000 },
             { name: 'iPhone 17', price: 1590000 },
@@ -71,12 +89,12 @@
         ];
 
         for(let i = 0; i < products.length; i++){
-            if(products[i].price >= 1000000){
-                console.log(`${products[i].name} : 고가 상품`);
+            if(products[i].price >= 10000000){
+                document.write('고가 상품');
             }else if(products[i].price >= 100000){
-                console.log(`${products[i].name} : 일반 상품`);
+                document.write('일반 상품');
             }else{
-                console.log(`${products[i].name} : 저가 상품`);
+                document.write('저가 상품');
             }
         }
     </script>

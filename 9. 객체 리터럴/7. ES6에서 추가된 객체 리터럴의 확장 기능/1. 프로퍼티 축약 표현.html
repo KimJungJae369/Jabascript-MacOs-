@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로퍼티 축약 표현</title>
+</head>
+<body>
+    
+    <!-- 
+        프로퍼티 축약 표현
+        = 객체 리터럴의 '프로퍼티 키'와 '프로퍼티 값'으로 구성
+        = 프로퍼티 값은 변수에 할당된 값 즉 식별자 표현식일 수도 있다
+        = 프로퍼티 값으로 변수를 사용하는 경우 변수 이름과 프로퍼티 키가 동일한 이름일 때 프로퍼티 키를 생략 할 수 있다 이때 프로퍼티 키는 변수 이름으로 자동 생성
+    -->
+
+
+    <script>
+        let x = 1, y = 2;
+
+        let obj = {
+            x : x,
+            y : y
+        }
+        console.log(x, y); // 1, 2
+
+        let a = 1, b = 2;
+
+        // 프로퍼티 축약
+        const obj2 = {x,y}
+        console.log(obj2); // {x: 1, y: 2}
+    </script>
+    
+</body>
+</html>

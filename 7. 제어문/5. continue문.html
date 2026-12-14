@@ -28,16 +28,27 @@
             { name: 'Apple Watch', stock: 7 }
         ];
 
-        let count = 0; // 마지막 개수 출력 변수
+        // let count = 0; // 마지막 개수 출력 변수
+
+        // for(let i = 0; i < products.length; i++){
+        //     if(products[i].stock === 0){
+        //         continue;
+        //     }
+        //     count++;
+        //     console.log(`${products[i].name} : 재고 ${products[i].stock}개`);
+        // }
+        // console.log(`판매 가능한 상품 개수 : ${count}`);
+
+        let num = 0;
 
         for(let i = 0; i < products.length; i++){
             if(products[i].stock === 0){
                 continue;
             }
-            count++;
+            num++;
             console.log(`${products[i].name} : 재고 ${products[i].stock}개`);
         }
-        console.log(`판매 가능한 상품 개수 : ${count}`);
+        console.log(`판매 가능한 상품 개수 : ${num}`);
     </script>
     
 </body>

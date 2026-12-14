@@ -24,14 +24,22 @@
         let charge = 2000;
         let count = 0;
 
-        do{
-            point += charge;
-            count++;
+    //     do{
+    //         point += charge;
+    //         count++;
 
-            console.log(`${count}회 충전 : ${point}포인트`);
-        }while(point < 10000)
+    //         console.log(`${count}회 충전 : ${point}포인트`);
+    //     }while(point < 10000)
 
-        console.log(`총 충전 횟수 : ${count}`);
+    //     console.log(`총 충전 횟수 : ${count}`);
+
+    do{
+        point += charge
+        count++;
+
+        console.log(`${count}회 충전 : ${point}포인트`);
+    }while(point < 10000);
+    console.log(`총 충전 횟수 : ${count}`);
     </script>
     
 </body>
