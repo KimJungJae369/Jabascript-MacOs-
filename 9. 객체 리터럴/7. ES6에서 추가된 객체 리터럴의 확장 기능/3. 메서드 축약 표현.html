@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메서드 축약 표현</title>
+</head>
+<body>
+
+    <!-- 
+        메서드 축약 표현
+        = ES5에서 메서드를 정의하려면 프로퍼티 값으로 함수를 할당
+        = ES6에서는 메서드를 정의할 때 fucntion 키워드를 생략한 축약 표현
+    -->
+
+    <script>
+        // ES5
+        let obj = {
+            name : 'Lee',
+            satHi(){
+                console.log('Hi! ' + this.name);
+            }
+        }
+        obj.satHi(); // Hi! Lee
+
+
+        // ES6
+        const obj2 = {
+            name : 'Lee',
+            sayHi2(){
+                console.log('Hello~ ' + this.name);
+            }
+        }
+        obj2.sayHi2(); // Hello~ Lee
+    </script>
+    
+</body>
+</html>

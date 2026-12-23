@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>계산된 프로퍼티 이름</title>
+</head>
+<body>
+    
+    <!-- 
+        계산된 프로퍼티 이름
+        = 문자열 또는 문장열로 타입 변환할수 있는 값으로 평가되는 표현식을 사용해 프로퍼티 키를 동적으로 생성할 수 있다
+        = 단 프로퍼티 키로 사용할 표현식을 대괄호([])로 묶어야 한다
+        = ES5에서 게산된 프로퍼티 이름으로 프로퍼티 키를 동적 생성하려면 객체 리터럴 외부에서 대괄호([...])표기법을 사용
+    -->
+
+    <script>
+        let prefix = 'prop';
+        let i = 0;
+        let obj = {};
+
+        // 계산된 프로퍼티 이름으로 프로퍼티 키 동적 생성
+        obj[prefix + '_' + ++i] = i;
+        obj[prefix + '_' + ++i] = i;
+        obj[prefix + '_' + ++i] = i;
+
+        console.log(obj); // {prop_1: 1, prop_2: 2, prop_3: 3}
+
+        const prefix2 = 'props';
+        let ii = 0;
+
+        const obj2 = {
+            [`${prefix2} - ${++ii}`] : ii,
+            [`${prefix2} - ${++ii}`] : ii,
+            [`${prefix2} - ${++ii}`] : ii,
+        }
+
+        console.log(obj2); // props - 1: 1, props - 2: 2, props - 3: 3
+    </script>
+
+</body>
+</html>
